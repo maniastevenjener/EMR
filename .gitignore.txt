@@ -1,0 +1,4 @@
+/sites/*/documents/
+/sites/*/sqlconf.php
+/interface/globals.php
+/vendor/
